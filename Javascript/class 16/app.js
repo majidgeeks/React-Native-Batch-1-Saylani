@@ -69,8 +69,8 @@
 
 
 for(let i = 1; i < 10; i++){
-    document.write('<br>');
     for(let j = 1; j <= i; j++){
         document.write(j);
     }
+    document.write('<br>');
 }
