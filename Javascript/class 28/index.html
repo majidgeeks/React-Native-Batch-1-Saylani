@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+  <h2>Stop watch</h2>
+
+  <div style="display: flex; justify-content: space-evenly;">
+    <p style="font-size: xx-large; width: 10px;" id="mili">0</p>
+    <p style="font-size: xx-large;">:</p>
+    <p style="font-size: xx-large; width: 10px;" id="seconds">0</p>
+    <p style="font-size: xx-large;">:</p>
+    <p style="font-size: xx-large; width: 10px;" id="minutes">0</p>
+    <p style="font-size: xx-large;">:</p>
+    <p style="font-size: xx-large; width: 10px;" id="hours">0</p>
+  </div>
+
+  <div>
+    <button onclick="start()">Start</button>
+    <button onclick="stop()">Stop</button>
+    <button onclick="reset()">Reset</button>
+  </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
